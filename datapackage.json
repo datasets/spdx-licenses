@@ -1,0 +1,316 @@
+{
+  "name": "spdx-licenses",
+  "title": "SPDX Licence Identifiers and Exceptions",
+  "description": "Every licence and licence exception on the SPDX License List, the standard short identifiers (MIT, Apache-2.0, GPL-3.0-or-later) used to label software and data, with OSI and FSF approval flags. The list has more than doubled since 2016, from 334 licences to 740, and only 141 of the 708 current ones are OSI-approved.",
+  "status": "enriched",
+  "version": "3.29.0",
+  "keywords": [
+    "SPDX license list",
+    "SPDX license identifiers",
+    "SPDX license exceptions",
+    "list of open source licenses",
+    "OSI approved licenses",
+    "FSF free licenses",
+    "software license identifiers",
+    "license short names",
+    "deprecated SPDX identifiers",
+    "how many open source licenses are there"
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal. The list's identifiers, names, flags and links are facts; SPDX states no blanket licence for the list itself, and the licence texts are not included here.",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SPDX License List data, release v3.29.0: json/licenses.json",
+      "path": "https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/json/licenses.json"
+    },
+    {
+      "title": "SPDX License List data, release v3.29.0: json/exceptions.json",
+      "path": "https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/json/exceptions.json"
+    },
+    {
+      "title": "SPDX License List (spdx.org/licenses)",
+      "path": "https://spdx.org/licenses/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "licenses",
+      "path": "data/licenses.csv",
+      "title": "Licences on the SPDX License List 3.29.0",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "license_id",
+            "type": "string",
+            "description": "SPDX short identifier, exactly as SPDX writes it (case as listed; SPDX matches identifiers case-insensitively)."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Full name of the licence."
+          },
+          {
+            "name": "is_deprecated",
+            "type": "boolean",
+            "description": "True if SPDX has deprecated the identifier (for example GPL-2.0, replaced by GPL-2.0-only and GPL-2.0-or-later). Deprecated identifiers stay valid for older documents."
+          },
+          {
+            "name": "is_osi_approved",
+            "type": "boolean",
+            "description": "True if SPDX records the licence as approved by the Open Source Initiative."
+          },
+          {
+            "name": "is_fsf_libre",
+            "type": "boolean",
+            "description": "True if SPDX records the licence as free (libre) by the Free Software Foundation. Blank where SPDX gives no FSF value: blank is not the same as false."
+          },
+          {
+            "name": "first_listed",
+            "type": "string",
+            "description": "First list version, among the releases in this dataset (2.4 onward), that contains the identifier; \"2.4 or earlier\" for identifiers already in 2.4."
+          },
+          {
+            "name": "reference_url",
+            "type": "string",
+            "format": "uri",
+            "description": "The licence's page on spdx.org, with its text."
+          }
+        ],
+        "primaryKey": [
+          "license_id"
+        ]
+      }
+    },
+    {
+      "name": "exceptions",
+      "path": "data/exceptions.csv",
+      "title": "Licence exceptions on the SPDX License List 3.29.0",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "exception_id",
+            "type": "string",
+            "description": "SPDX short identifier of the exception, used after WITH in a licence expression (e.g. Apache-2.0 WITH LLVM-exception)."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Full name of the exception."
+          },
+          {
+            "name": "is_deprecated",
+            "type": "boolean",
+            "description": "True if SPDX has deprecated the identifier."
+          },
+          {
+            "name": "first_listed",
+            "type": "string",
+            "description": "First list version, among the releases in this dataset (2.4 onward), that contains the identifier; \"2.4 or earlier\" for identifiers already in 2.4."
+          },
+          {
+            "name": "reference_url",
+            "type": "string",
+            "format": "uri",
+            "description": "The exception's page on spdx.org, with its text."
+          }
+        ],
+        "primaryKey": [
+          "exception_id"
+        ]
+      }
+    },
+    {
+      "name": "links",
+      "path": "data/links.csv",
+      "title": "Other places each licence or exception text is published",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "license or exception.",
+            "constraints": {
+              "enum": [
+                "license",
+                "exception"
+              ]
+            }
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "license_id or exception_id."
+          },
+          {
+            "name": "link_order",
+            "type": "integer",
+            "description": "Position of the link in SPDX's list for that identifier, from 1."
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "A page where the licence or exception text is published (SPDX's \"see also\" links, as listed; some are archived copies or no longer resolve)."
+          }
+        ],
+        "primaryKey": [
+          "kind",
+          "id",
+          "link_order"
+        ]
+      }
+    },
+    {
+      "name": "releases",
+      "path": "data/releases.csv",
+      "title": "Size of the SPDX License List at each release, 2016 to 2026",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "version",
+            "type": "string",
+            "description": "License list version."
+          },
+          {
+            "name": "release_date",
+            "type": "date",
+            "description": "Release date (ISO). For 2.6 the file states 6 Jan 2016, which must mean 2017: it follows 2.5 (July 2016)."
+          },
+          {
+            "name": "stated_release_date",
+            "type": "string",
+            "description": "Release date exactly as the release file states it."
+          },
+          {
+            "name": "licenses",
+            "type": "integer",
+            "description": "Licence identifiers in the release, including deprecated ones."
+          },
+          {
+            "name": "licenses_current",
+            "type": "integer",
+            "description": "Licence identifiers not deprecated."
+          },
+          {
+            "name": "licenses_deprecated",
+            "type": "integer",
+            "description": "Deprecated licence identifiers."
+          },
+          {
+            "name": "osi_approved",
+            "type": "integer",
+            "description": "Licence identifiers flagged OSI-approved, including deprecated ones."
+          },
+          {
+            "name": "exceptions",
+            "type": "integer",
+            "description": "Exception identifiers in the release."
+          }
+        ],
+        "primaryKey": [
+          "version"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "list-growth",
+      "title": "The SPDX licence list has more than doubled since 2016",
+      "description": "Licences on the SPDX License List at each release. It grew from 334 in April 2016 to 500 by the end of 2022, then added 240 more in under four years, to 740 in September 2026.",
+      "resourceName": "releases",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "dateFields": [
+          "release_date"
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            800
+          ],
+          "label": "Licences on the list"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "release_date",
+            "y": "licenses",
+            "stroke": "#111827",
+            "sort": "release_date"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2016-04-29",
+                "v": 334,
+                "label": "April 2016: 334"
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2022-11-30",
+                "v": 500,
+                "label": "End of 2022: 500"
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": -6,
+            "dy": -14,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2026-09-16",
+                "v": 740,
+                "label": "Sept 2026: 740"
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

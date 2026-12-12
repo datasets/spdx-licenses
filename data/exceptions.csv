@@ -1,0 +1,87 @@
+exception_id,name,is_deprecated,first_listed,reference_url
+389-exception,389 Directory Server Exception,false,2.4 or earlier,https://spdx.org/licenses/389-exception.html
+Asterisk-exception,Asterisk exception,false,3.21,https://spdx.org/licenses/Asterisk-exception.html
+Asterisk-linking-protocols-exception,Asterisk linking protocols exception,false,3.24.0,https://spdx.org/licenses/Asterisk-linking-protocols-exception.html
+Autoconf-exception-2.0,Autoconf exception 2.0,false,2.4 or earlier,https://spdx.org/licenses/Autoconf-exception-2.0.html
+Autoconf-exception-3.0,Autoconf exception 3.0,false,2.4 or earlier,https://spdx.org/licenses/Autoconf-exception-3.0.html
+Autoconf-exception-generic,Autoconf generic exception,false,3.20,https://spdx.org/licenses/Autoconf-exception-generic.html
+Autoconf-exception-generic-3.0,Autoconf generic exception for GPL-3.0,false,3.22,https://spdx.org/licenses/Autoconf-exception-generic-3.0.html
+Autoconf-exception-macro,Autoconf macro exception,false,3.21,https://spdx.org/licenses/Autoconf-exception-macro.html
+Bison-exception-1.24,Bison exception 1.24,false,3.23,https://spdx.org/licenses/Bison-exception-1.24.html
+Bison-exception-2.2,Bison exception 2.2,false,2.4 or earlier,https://spdx.org/licenses/Bison-exception-2.2.html
+Bootloader-exception,Bootloader Distribution Exception,false,3.0,https://spdx.org/licenses/Bootloader-exception.html
+CGAL-linking-exception,CGAL Linking Exception,false,3.26.0,https://spdx.org/licenses/CGAL-linking-exception.html
+CLISP-exception-2.0,CLISP exception 2.0,false,2.4 or earlier,https://spdx.org/licenses/CLISP-exception-2.0.html
+Classpath-exception-2.0,Classpath exception 2.0,false,2.4 or earlier,https://spdx.org/licenses/Classpath-exception-2.0.html
+Classpath-exception-2.0-short,Classpath exception 2.0 - short,false,3.28.0,https://spdx.org/licenses/Classpath-exception-2.0-short.html
+DigiRule-FOSS-exception,DigiRule FOSS License Exception,false,2.4 or earlier,https://spdx.org/licenses/DigiRule-FOSS-exception.html
+Digia-Qt-LGPL-exception-1.1,Digia Qt LGPL Exception version 1.1,false,3.27.0,https://spdx.org/licenses/Digia-Qt-LGPL-exception-1.1.html
+FLTK-exception,FLTK exception,false,2.4 or earlier,https://spdx.org/licenses/FLTK-exception.html
+Fawkes-Runtime-exception,Fawkes Runtime Exception,false,2.4 or earlier,https://spdx.org/licenses/Fawkes-Runtime-exception.html
+Font-exception-2.0,Font exception 2.0,false,2.4 or earlier,https://spdx.org/licenses/Font-exception-2.0.html
+GCC-exception-2.0,GCC Runtime Library exception 2.0,false,2.4 or earlier,https://spdx.org/licenses/GCC-exception-2.0.html
+GCC-exception-2.0-note,GCC    Runtime Library exception 2.0 - note variant,false,3.22,https://spdx.org/licenses/GCC-exception-2.0-note.html
+GCC-exception-3.1,GCC Runtime Library exception 3.1,false,2.4 or earlier,https://spdx.org/licenses/GCC-exception-3.1.html
+GNAT-exception,GNAT exception,false,3.20,https://spdx.org/licenses/GNAT-exception.html
+GNOME-examples-exception,GNOME examples exception,false,3.23,https://spdx.org/licenses/GNOME-examples-exception.html
+GNU-compiler-exception,GNU Compiler Exception,false,3.22,https://spdx.org/licenses/GNU-compiler-exception.html
+GPL-3.0-389-ds-base-exception,GPL-3.0 389 DS Base Exception,false,3.26.0,https://spdx.org/licenses/GPL-3.0-389-ds-base-exception.html
+GPL-3.0-interface-exception,GPL-3.0 Interface Exception,false,3.21,https://spdx.org/licenses/GPL-3.0-interface-exception.html
+GPL-3.0-linking-exception,GPL-3.0 Linking Exception,false,3.8,https://spdx.org/licenses/GPL-3.0-linking-exception.html
+GPL-3.0-linking-source-exception,GPL-3.0 Linking Exception (with Corresponding Source),false,3.8,https://spdx.org/licenses/GPL-3.0-linking-source-exception.html
+GPL-CC-1.0,GPL Cooperation Commitment 1.0,false,3.5,https://spdx.org/licenses/GPL-CC-1.0.html
+GStreamer-exception-2005,GStreamer Exception (2005),false,3.18,https://spdx.org/licenses/GStreamer-exception-2005.html
+GStreamer-exception-2008,GStreamer Exception (2008),false,3.18,https://spdx.org/licenses/GStreamer-exception-2008.html
+Gmsh-exception,Gmsh exception,false,3.23,https://spdx.org/licenses/Gmsh-exception.html
+Google-Patent-WebM,Google Additional IP Rights Grant (Patents) - WebM,false,3.29.0,https://spdx.org/licenses/Google-Patent-WebM.html
+Independent-modules-exception,Independent Module Linking exception,false,3.26.0,https://spdx.org/licenses/Independent-modules-exception.html
+KiCad-libraries-exception,KiCad Libraries Exception,false,3.17,https://spdx.org/licenses/KiCad-libraries-exception.html
+LGPL-3.0-linking-exception,LGPL-3.0 Linking Exception,false,3.9,https://spdx.org/licenses/LGPL-3.0-linking-exception.html
+LLGPL,LLGPL Preamble,false,3.21,https://spdx.org/licenses/LLGPL.html
+LLVM-exception,LLVM Exception,false,3.1,https://spdx.org/licenses/LLVM-exception.html
+LZMA-exception,LZMA exception,false,2.4 or earlier,https://spdx.org/licenses/LZMA-exception.html
+Libtool-exception,Libtool Exception,false,2.4 or earlier,https://spdx.org/licenses/Libtool-exception.html
+Linux-syscall-note,Linux Syscall Note,false,3.0,https://spdx.org/licenses/Linux-syscall-note.html
+Nokia-Qt-exception-1.1,Nokia Qt LGPL exception 1.1,true,2.4 or earlier,https://spdx.org/licenses/Nokia-Qt-exception-1.1.html
+OCCT-exception-1.0,Open CASCADE Exception 1.0,false,2.4 or earlier,https://spdx.org/licenses/OCCT-exception-1.0.html
+OCaml-LGPL-linking-exception,OCaml LGPL Linking Exception,false,3.3,https://spdx.org/licenses/OCaml-LGPL-linking-exception.html
+OpenJDK-assembly-exception-1.0,OpenJDK Assembly exception 1.0,false,3.1,https://spdx.org/licenses/OpenJDK-assembly-exception-1.0.html
+PCRE2-exception,PCRE2 exception,false,3.24.0,https://spdx.org/licenses/PCRE2-exception.html
+PS-or-PDF-font-exception-20170817,PS/PDF font exception (2017-08-17),false,3.2,https://spdx.org/licenses/PS-or-PDF-font-exception-20170817.html
+QPL-1.0-INRIA-2004-exception,INRIA QPL 1.0 2004 variant exception,false,3.20,https://spdx.org/licenses/QPL-1.0-INRIA-2004-exception.html
+Qt-GPL-exception-1.0,Qt GPL exception 1.0,false,3.2,https://spdx.org/licenses/Qt-GPL-exception-1.0.html
+Qt-LGPL-exception-1.1,Qt LGPL exception 1.1,false,3.2,https://spdx.org/licenses/Qt-LGPL-exception-1.1.html
+Qwt-exception-1.0,Qwt exception 1.0,false,2.4 or earlier,https://spdx.org/licenses/Qwt-exception-1.0.html
+RRDtool-FLOSS-exception-2.0,RRDtool FLOSS exception 2.0,false,3.24.0,https://spdx.org/licenses/RRDtool-FLOSS-exception-2.0.html
+SANE-exception,SANE Exception,false,3.22,https://spdx.org/licenses/SANE-exception.html
+SHL-2.0,Solderpad Hardware License v2.0,false,3.9,https://spdx.org/licenses/SHL-2.0.html
+SHL-2.1,Solderpad Hardware License v2.1,false,3.9,https://spdx.org/licenses/SHL-2.1.html
+SWI-exception,SWI exception,false,3.20,https://spdx.org/licenses/SWI-exception.html
+Simple-Library-Usage-exception,Simple Library Usage Exception,false,3.28.0,https://spdx.org/licenses/Simple-Library-Usage-exception.html
+Spelling-Provider-LGPL-exception,Spelling Provider LGPL exception,false,3.29.0,https://spdx.org/licenses/Spelling-Provider-LGPL-exception.html
+Swift-exception,Swift Exception,false,3.6,https://spdx.org/licenses/Swift-exception.html
+Texinfo-exception,Texinfo exception,false,3.22,https://spdx.org/licenses/Texinfo-exception.html
+UBDL-exception,Unmodified Binary Distribution exception,false,3.22,https://spdx.org/licenses/UBDL-exception.html
+Universal-FOSS-exception-1.0,"Universal FOSS Exception, Version 1.0",false,3.6,https://spdx.org/licenses/Universal-FOSS-exception-1.0.html
+WxWindows-exception-3.1,WxWindows Library Exception 3.1,false,2.4 or earlier,https://spdx.org/licenses/WxWindows-exception-3.1.html
+cryptsetup-OpenSSL-exception,cryptsetup OpenSSL exception,false,3.21,https://spdx.org/licenses/cryptsetup-OpenSSL-exception.html
+eCos-exception-2.0,eCos exception 2.0,false,2.4 or earlier,https://spdx.org/licenses/eCos-exception-2.0.html
+erlang-otp-linking-exception,Erlang/OTP Linking Exception,false,3.25.0,https://spdx.org/licenses/erlang-otp-linking-exception.html
+fmt-exception,fmt exception,false,3.23,https://spdx.org/licenses/fmt-exception.html
+freertos-exception-2.0,FreeRTOS Exception 2.0,false,2.4 or earlier,https://spdx.org/licenses/freertos-exception-2.0.html
+gnu-javamail-exception,GNU JavaMail exception,false,2.4 or earlier,https://spdx.org/licenses/gnu-javamail-exception.html
+harbour-exception,harbour exception,false,3.26.0,https://spdx.org/licenses/harbour-exception.html
+i2p-gpl-java-exception,i2p GPL+Java Exception,false,2.4 or earlier,https://spdx.org/licenses/i2p-gpl-java-exception.html
+kvirc-openssl-exception,kvirc OpenSSL Exception,false,3.28.0,https://spdx.org/licenses/kvirc-openssl-exception.html
+libpri-OpenH323-exception,libpri OpenH323 exception,false,3.21,https://spdx.org/licenses/libpri-OpenH323-exception.html
+mif-exception,Macros and Inline Functions Exception,false,2.4 or earlier,https://spdx.org/licenses/mif-exception.html
+mxml-exception,mxml Exception,false,3.26.0,https://spdx.org/licenses/mxml-exception.html
+openvpn-openssl-exception,OpenVPN OpenSSL Exception,false,2.4 or earlier,https://spdx.org/licenses/openvpn-openssl-exception.html
+polyparse-exception,Polyparse Exception,false,3.27.0,https://spdx.org/licenses/polyparse-exception.html
+romic-exception,Romic Exception,false,3.25.0,https://spdx.org/licenses/romic-exception.html
+rsync-linking-exception,rsync Linking Exception,false,3.28.0,https://spdx.org/licenses/rsync-linking-exception.html
+sqlitestudio-OpenSSL-exception,sqlitestudio OpenSSL exception,false,3.28.0,https://spdx.org/licenses/sqlitestudio-OpenSSL-exception.html
+stunnel-exception,stunnel Exception,false,3.22,https://spdx.org/licenses/stunnel-exception.html
+u-boot-exception-2.0,U-Boot exception 2.0,false,2.4 or earlier,https://spdx.org/licenses/u-boot-exception-2.0.html
+vsftpd-openssl-exception,vsftpd OpenSSL exception,false,3.21,https://spdx.org/licenses/vsftpd-openssl-exception.html
+x11vnc-openssl-exception,x11vnc OpenSSL Exception,false,3.19,https://spdx.org/licenses/x11vnc-openssl-exception.html
