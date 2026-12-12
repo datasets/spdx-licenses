@@ -19,7 +19,7 @@
   "licenses": [
     {
       "name": "CC0-1.0",
-      "title": "Creative Commons Zero v1.0 Universal. The list's identifiers, names, flags and links are facts; SPDX states no blanket licence for the list itself, and the licence texts are not included here.",
+      "title": "Creative Commons Zero v1.0 Universal. SPDX states no licence for the list itself; its identifiers, names, flags and links are facts, and DataHub dedicates any rights it holds in this compilation under CC0. The licence texts are not included.",
       "path": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ],

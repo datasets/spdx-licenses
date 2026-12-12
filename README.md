@@ -3,8 +3,8 @@ SPDX identifiers are the short names, such as `MIT`, `Apache-2.0` and `GPL-3.0-o
 ## What stands out
 
 - **The list has more than doubled in ten years.** It had 334 licences in April 2016 and 500 by the end of 2022; 240 more have been added since, to 740 in September 2026. Exceptions went from 25 to 86.
-- **Most listed licences are neither OSI- nor FSF-approved.** Of the 708 current (not deprecated) licences, 141 are OSI-approved and 109 FSF-free; 63 are both, and 521 are neither. The list records licences found in real code, not a list of recommended ones.
-- **Variants make up much of the list.** There are 55 Creative Commons identifiers, 41 BSD variants and 26 "Historical Permission Notice and Disclaimer" (HPND) variants.
+- **Most listed licences carry neither approval.** Of the 708 current (not deprecated) licences, 141 are OSI-approved and 109 are marked free by the FSF; 63 have both marks and 521 have neither. SPDX records an FSF verdict for only 147 licences, so many have simply not been assessed. The list records licences found in real code, not recommended ones.
+- **Variants make up much of the list.** Among current licences there are 55 Creative Commons identifiers (plus CC0), 41 BSD variants and 26 "Historical Permission Notice and Disclaimer" (HPND) variants.
 
 ## Data
 
@@ -24,9 +24,9 @@ The licence texts themselves are not included: follow `reference_url` to read th
 
 ## Source and licence
 
-[SPDX License List](https://spdx.org/licenses/), maintained by the SPDX Legal Team (a Linux Foundation project), from the tagged release files in [spdx/license-list-data](https://github.com/spdx/license-list-data): `json/licenses.json` and `json/exceptions.json` at tag `v3.29.0` (released 16 September 2026; commit `76c9a79`) and at each earlier tag back to `v2.4`, retrieved 12 December 2026 and archived in `archive/`.
+[SPDX License List](https://spdx.org/licenses/), maintained by the SPDX Legal Team (a Linux Foundation project), from the tagged release files in [spdx/license-list-data](https://github.com/spdx/license-list-data): `json/licenses.json` and `json/exceptions.json` at tag `v3.29.0` (released 16 September 2026; commit `31ba1a5`) and at each earlier tag back to `v2.4`, retrieved 12 December 2026 and archived in `archive/`.
 
-SPDX's data repository states no licence for the list itself ("Please see the respective repositories for licensing information"); its source files carry `CC0-1.0` notices. The identifiers, names, approval flags and links here are facts, so this dataset is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The licence texts, which have their own copyright, are left out. Please credit "SPDX License List, spdx.org/licenses".
+SPDX states no licence for the list itself: its data repository says "Please see the respective repositories for licensing information", and the `CC0-1.0` notices in the source repository cover only its schema and build files. The identifiers, names, approval flags and links here are facts, and we dedicate whatever rights we hold in this compilation to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The licence texts, which have their own copyright, are left out. Please credit "SPDX License List, spdx.org/licenses".
 
 Changes made here: JSON converted to CSV, "see also" links split into their own table, release dates in ISO format (the 2.6 file states "6 Jan 2016", corrected to 2017), and `first_listed` and the release counts computed from the archived releases. SPDX has not reviewed or endorsed them.
 
