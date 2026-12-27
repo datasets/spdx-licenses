@@ -4,7 +4,7 @@ SPDX identifiers are the short names, such as `MIT`, `Apache-2.0` and `GPL-3.0-o
 
 - **The list has more than doubled in ten years.** It had 334 licences in April 2016 and 500 by the end of 2022; 240 more have been added since, to 740 in September 2026. Exceptions went from 25 to 86.
 - **Most listed licences carry neither approval.** Of the 708 current (not deprecated) licences, 141 are OSI-approved and 109 are marked free by the FSF; 63 have both marks and 521 have neither. SPDX records an FSF verdict for only 147 licences, so many have simply not been assessed. The list records licences found in real code, not recommended ones.
-- **Variants make up much of the list.** Among current licences there are 55 Creative Commons identifiers (plus CC0), 41 BSD variants and 26 "Historical Permission Notice and Disclaimer" (HPND) variants.
+- **Variants make up much of the list.** Among current licences there are 55 Creative Commons identifiers (plus CC0), 41 BSD variants, 34 GNU identifiers (GPL, LGPL, AGPL and GFDL) and 26 "Historical Permission Notice and Disclaimer" (HPND) variants.
 
 ## Data
 
